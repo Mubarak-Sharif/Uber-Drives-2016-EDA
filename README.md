@@ -1,87 +1,112 @@
-# My Uber Drives 2016: Exploratory Data Analysis
+<h1 align="center">🚖 My Uber Drives 2016</h1>
+<p align="center"><b>Exploratory Data Analysis of 1,150 Uber trips</b><br>When, where, why and how far: answered with Python.</p>
 
-An exploratory data analysis of **1,150 Uber trips** recorded during 2016, built with Python, pandas and Seaborn. The project covers data cleaning, feature engineering and a set of charts that answer basic business questions: when, where, why and how far.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
+  <img src="https://img.shields.io/badge/Seaborn-0F766E?style=for-the-badge" alt="Seaborn">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
+</p>
 
-![Dashboard](images/screenshot.png)
+<p align="center">
+  <img src="images/screenshot.png" alt="Uber Drives 2016 dashboard" width="900">
+</p>
 
-## Highlights
+---
 
-| Metric | Value |
-| --- | --- |
-| Trips (after cleaning) | **1,150** |
-| Total distance | **12,119.8 miles** |
-| Mean / median trip | 10.54 / 6.0 miles |
-| Longest trip | 310.3 miles |
-| Round trips | 284 (24.7%) |
+## 📌 Overview
 
-## Key Findings
+This project explores one driver's Uber trip log for 2016. The raw file had a summary row, a duplicate and impossible zero-time trips, so the notebook first **cleans the data**, then adds new features (month, weekday, distance bucket, round trip, speed) and finally answers basic business questions with charts.
 
-1. **Business dominates.** 1,073 Business trips against 77 Personal (93%).
-2. **Meetings and meals lead.** Meeting (186), Meal/Entertain (160), Errand/Supplies (128), Customer Visit (101).
-3. **Cary is the hub.** 201 trips start there and 202 end there. `Unknown Location` is second (146 starts), so about 13% of start places were never recorded.
-4. **December is the busiest month** (146 trips), September the quietest (34).
-5. **Friday is the busiest weekday** (205 trips). The busiest hour is 15:00 (97 trips).
-6. **Most trips are short.** 836 trips (72.7%) are under 10 miles and only 26 are above 50 miles.
-7. **About one in four trips is a round trip** (start and stop are the same place).
+## 🎯 At a Glance
 
-## Data Cleaning
+| 🚗 Trips | 🛣️ Total Miles | 📏 Mean / Median | 🏁 Longest Trip | 🔁 Round Trips |
+| :---: | :---: | :---: | :---: | :---: |
+| **1,150** | **12,119.8** | **10.54 / 6.0 mi** | **310.3 mi** | **284 (24.7%)** |
 
-Three problems were found in the raw file and fixed in the notebook:
+## 🔍 Key Findings
 
-1. **Totals row removed.** The last row (`START_DATE = Totals`, `MILES = 12,204.7`) is a summary, not a trip. Keeping it would have nearly doubled the total distance.
-2. **1 duplicate removed.** 28 June 2016, Durham to Cary, 9.9 miles, Meeting.
-3. **4 zero-time trips removed.** Start and end times were identical while the distance was not zero (for example 69.1 miles in 0 minutes). They were removed by condition, not by row position.
+- 💼 **Business dominates:** 1,073 Business trips vs 77 Personal (93%).
+- 🤝 **Top purposes:** Meeting (186), Meal/Entertain (160), Errand/Supplies (128), Customer Visit (101).
+- 📍 **Cary is the hub:** 201 trips start there and 202 end there. About 13% of start places were never recorded (`Unknown Location`).
+- 📅 **December is the busiest month** (146 trips), **September the quietest** (34).
+- 🗓️ **Friday is the busiest weekday** (205 trips); the busiest hour is **15:00** (97 trips).
+- 📏 **Most trips are short:** 836 trips (72.7%) are under 10 miles, only 26 are above 50 miles.
+- 🔁 **About 1 in 4 trips is a round trip** (same start and stop).
 
-Column names were cleaned (the `*` suffix removed) and date columns converted to datetime. `PURPOSE` is missing in 498 trips (43.3%). Those rows were kept because the trip is real and only the purpose is unknown.
+## 🧹 Data Cleaning
 
-Raw file: 1,156 rows, 7 columns. Cleaned file: 1,150 rows, 15 columns.
+| # | Problem found | Fix |
+| :---: | --- | --- |
+| 1 | `Totals` summary row (12,204.7 miles) at the end of the file | Removed, it would have nearly doubled total distance |
+| 2 | 1 duplicate trip (28 Jun 2016, Durham to Cary, 9.9 mi) | Removed |
+| 3 | 4 trips with equal start and end time but non-zero distance | Removed by condition, not by row position |
 
-## Limitations
+Column names were cleaned (`*` removed) and dates converted to datetime. `PURPOSE` is missing in 498 trips (43.3%); these were **kept** because the trip itself is real.
 
-- **Speed** is reported but not used as a headline. A few very short trips show unrealistic speeds because duration was recorded in whole minutes.
-- **Day / Night** split uses `start hour >= 18` as night, so trips between 00:00 and 05:59 fall under "Day Ride". Treat that split as a rough indicator.
-- `PURPOSE` and some start places are missing, so purpose and location findings describe recorded trips only.
+**Raw:** 1,156 rows × 7 columns → **Cleaned:** 1,150 rows × 15 columns
 
-## Dataset
+<details>
+<summary><b>⚠️ Limitations (click to expand)</b></summary>
+
+<br>
+
+- **Speed** is reported but not used as a headline: a few very short trips show unrealistic speeds because duration was recorded in whole minutes.
+- **Day / Night** uses `start hour >= 18` as night, so trips between 00:00 and 05:59 are counted as "Day Ride". Treat that split as a rough indicator.
+- Missing `PURPOSE` and start places mean those findings describe recorded trips only.
+
+</details>
+
+<details>
+<summary><b>📋 Dataset columns (click to expand)</b></summary>
+
+<br>
 
 | Column | Description |
 | --- | --- |
-| START_DATE | Trip start date and time |
-| END_DATE | Trip end date and time |
+| START_DATE / END_DATE | Trip start and end date-time |
 | CATEGORY | Business or Personal |
-| START | Start place |
-| STOP | Stop place |
+| START / STOP | Start and stop place |
 | MILES | Trip distance in miles |
 | PURPOSE | Purpose of the trip |
 
-The cleaned file adds: `MONTH`, `MILES_BUCKET`, `DAY_NIGHT`, `DAY`, `ROUND_TRIP`, `DURATION_HRS`, `SPEED_KMH`, `HOUR`.
+Added in the cleaned file: `MONTH`, `MILES_BUCKET`, `DAY_NIGHT`, `DAY`, `ROUND_TRIP`, `DURATION_HRS`, `SPEED_KMH`, `HOUR`.
 
-## Repository Structure
+</details>
+
+## 📂 Repository Structure
 
 ```
 Uber-Drives-2016-EDA/
-├── Uber_Drivers_EDA.ipynb          # full analysis: cleaning, charts, findings
-├── My_Uber_Drives_-_2016.csv       # raw dataset as received
-├── My_Uber_Drives_2016_Cleaned.csv # cleaned dataset (1,150 trips)
+├── Uber_Drivers_EDA.ipynb           # full analysis: cleaning, charts, findings
+├── My_Uber_Drives_-_2016.csv        # raw dataset as received
+├── My_Uber_Drives_2016_Cleaned.csv  # cleaned dataset (1,150 trips)
 ├── images/
-│   └── screenshot.png              # dashboard preview
+│   └── screenshot.png               # dashboard preview
 ├── requirements.txt
 └── README.md
 ```
 
-## How to Run
+## ▶️ How to Run
 
 ```bash
+git clone https://github.com/Mubarak-Sharif/Uber-Drives-2016-EDA.git
+cd Uber-Drives-2016-EDA
 pip install -r requirements.txt
 jupyter notebook Uber_Drivers_EDA.ipynb
 ```
 
-Choose **Kernel > Restart & Run All**. The notebook reads `My_Uber_Drives_-_2016.csv` from the same folder and saves `My_Uber_Drives_2016_Cleaned.csv`.
+Then choose **Kernel → Restart & Run All**. The notebook reads the raw CSV and saves the cleaned one.
 
-## Tools
+## 🛠️ Tools Used
 
 Python · pandas · NumPy · Matplotlib · Seaborn · Jupyter Notebook
 
-## Author
+---
 
-**Mubarak Sharif**, Data Analyst
+## 👤 Author
+
+**Mubarak Sharif**  
+Data Analyst | Power BI • SQL • Excel • Python
+
+🔗 [LinkedIn](https://www.linkedin.com/in/mubarak-sharif) • 💻 [GitHub](https://github.com/Mubarak-Sharif)
