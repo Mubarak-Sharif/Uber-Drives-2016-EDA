@@ -29,6 +29,8 @@ This project explores one driver's Uber trip log for 2016. The raw file had a su
 - 💼 **Business dominates:** 1,073 Business trips vs 77 Personal (93%).
 - 🤝 **Top purposes:** Meeting (186), Meal/Entertain (160), Errand/Supplies (128), Customer Visit (101).
 - 📍 **Cary is the hub:** 201 trips start there and 202 end there. About 13% of start places were never recorded (`Unknown Location`).
+- 🛠️ **Karachi, fixed:** the raw file spelled it two ways (`Kar?chi` and `Karachi`), merged, so Karachi has 30 starts and 27 stops.
+- 🛠️ **Rawalpindi, fixed:** the raw file spelled it two ways (`R?walpindi` and `Rawalpindi`), merged, so Rawalpindi has 16 starts and 18 stops.
 - 📅 **December is the busiest month** (146 trips), **September the quietest** (34).
 - 🗓️ **Friday is the busiest weekday** (205 trips); the busiest hour is **15:00** (97 trips).
 - 📏 **Most trips are short:** 836 trips (72.7%) are under 10 miles, only 26 are above 50 miles.
@@ -41,6 +43,8 @@ This project explores one driver's Uber trip log for 2016. The raw file had a su
 | 1 | `Totals` summary row (12,204.7 miles) at the end of the file | Removed, it would have nearly doubled total distance |
 | 2 | 1 duplicate trip (28 Jun 2016, Durham to Cary, 9.9 mi) | Removed |
 | 3 | 4 trips with equal start and end time but non-zero distance | Removed by condition, not by row position |
+| 4 | Karachi spelled two ways in the raw file (`Kar?chi` and `Karachi`) | Merged into `Karachi`, 30 starts and 27 stops in the cleaned data |
+| 5 | Rawalpindi spelled two ways in the raw file (`R?walpindi` and `Rawalpindi`) | Merged into `Rawalpindi`, 16 starts and 18 stops in the cleaned data |
 
 Column names were cleaned (`*` removed) and dates converted to datetime. `PURPOSE` is missing in 498 trips (43.3%); these were **kept** because the trip itself is real.
 

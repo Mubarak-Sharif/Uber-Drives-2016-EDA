@@ -138,9 +138,9 @@ START_DATE,END_DATE,CATEGORY,START,STOP,MILES,PURPOSE,MONTH,MILES_BUCKET,DAY_NIG
 2016-02-20 07:59:00,2016-02-20 08:32:00,Personal,Unknown Location,Islamabad,14.4,,February,10-20 miles,Day Ride,Saturday,False,0.55,42.14,7
 2016-02-20 10:48:00,2016-02-20 10:56:00,Personal,Islamabad,Islamabad,3.0,,February,0-10 miles,Day Ride,Saturday,True,0.13,37.14,10
 2016-02-20 11:45:00,2016-02-20 11:53:00,Personal,Islamabad,Islamabad,1.5,,February,0-10 miles,Day Ride,Saturday,True,0.13,18.57,11
-2016-02-20 12:41:00,2016-02-20 13:17:00,Business,Islamabad,R?walpindi,18.4,,February,10-20 miles,Day Ride,Saturday,False,0.6,49.35,12
-2016-02-20 14:50:00,2016-02-20 15:54:00,Business,R?walpindi,R?walpindi,23.1,Meeting,February,20-30 miles,Day Ride,Saturday,True,1.07,34.74,14
-2016-02-20 16:59:00,2016-02-20 17:54:00,Personal,R?walpindi,Unknown Location,16.5,,February,10-20 miles,Day Ride,Saturday,False,0.92,28.86,16
+2016-02-20 12:41:00,2016-02-20 13:17:00,Business,Islamabad,Rawalpindi,18.4,,February,10-20 miles,Day Ride,Saturday,False,0.6,49.35,12
+2016-02-20 14:50:00,2016-02-20 15:54:00,Business,Rawalpindi,Rawalpindi,23.1,Meeting,February,20-30 miles,Day Ride,Saturday,True,1.07,34.74,14
+2016-02-20 16:59:00,2016-02-20 17:54:00,Personal,Rawalpindi,Unknown Location,16.5,,February,10-20 miles,Day Ride,Saturday,False,0.92,28.86,16
 2016-02-20 18:00:00,2016-02-20 18:03:00,Business,Unknown Location,Unknown Location,3.2,Errand/Supplies,February,0-10 miles,Night Ride,Saturday,True,0.05,103.0,18
 2016-02-20 19:28:00,2016-02-20 19:49:00,Business,Unknown Location,Unknown Location,7.7,Errand/Supplies,February,0-10 miles,Night Ride,Saturday,True,0.35,35.41,19
 2016-02-21 09:07:00,2016-02-21 09:46:00,Business,Unknown Location,Islamabad,14.5,,February,10-20 miles,Day Ride,Sunday,False,0.65,35.9,9
@@ -153,7 +153,7 @@ START_DATE,END_DATE,CATEGORY,START,STOP,MILES,PURPOSE,MONTH,MILES_BUCKET,DAY_NIG
 2016-02-21 15:14:00,2016-02-21 15:31:00,Business,Islamabad,Noorpur Shahan,8.1,Temporary Site,February,0-10 miles,Day Ride,Sunday,False,0.28,46.56,15
 2016-02-21 15:36:00,2016-02-21 15:41:00,Business,Noorpur Shahan,Unknown Location,2.2,Meal/Entertain,February,0-10 miles,Day Ride,Sunday,False,0.08,44.26,15
 2016-02-21 16:04:00,2016-02-21 16:32:00,Business,Unknown Location,Unknown Location,9.7,,February,0-10 miles,Day Ride,Sunday,True,0.47,33.21,16
-2016-02-21 23:15:00,2016-02-21 23:52:00,Business,Unknown Location,R?walpindi,20.0,Meeting,February,10-20 miles,Night Ride,Sunday,False,0.62,51.91,23
+2016-02-21 23:15:00,2016-02-21 23:52:00,Business,Unknown Location,Rawalpindi,20.0,Meeting,February,10-20 miles,Night Ride,Sunday,False,0.62,51.91,23
 2016-02-22 21:54:00,2016-02-22 22:09:00,Business,Morrisville,Cary,8.1,Customer Visit,February,0-10 miles,Night Ride,Monday,False,0.25,52.14,21
 2016-02-24 14:30:00,2016-02-24 14:35:00,Business,Whitebridge,Preston,1.5,,February,0-10 miles,Day Ride,Wednesday,False,0.08,30.18,14
 2016-02-24 15:19:00,2016-02-24 15:25:00,Business,Preston,Whitebridge,1.7,Errand/Supplies,February,0-10 miles,Day Ride,Wednesday,False,0.1,27.36,15
@@ -654,7 +654,7 @@ START_DATE,END_DATE,CATEGORY,START,STOP,MILES,PURPOSE,MONTH,MILES_BUCKET,DAY_NIG
 2016-08-12 18:49:00,2016-08-12 18:52:00,Business,Whitebridge,Westpark Place,1.9,,August,0-10 miles,Night Ride,Friday,False,0.05,61.15,18
 2016-08-12 18:56:00,2016-08-12 19:05:00,Business,Westpark Place,Whitebridge,1.8,,August,0-10 miles,Night Ride,Friday,False,0.15,19.31,18
 2016-08-13 15:35:00,2016-08-13 15:58:00,Business,Cary,Morrisville,8.4,Meeting,August,0-10 miles,Day Ride,Saturday,False,0.38,35.57,15
-2016-08-15 09:05:00,2016-08-15 09:52:00,Business,R?walpindi,Unknown Location,15.6,,August,10-20 miles,Day Ride,Monday,False,0.78,32.19,9
+2016-08-15 09:05:00,2016-08-15 09:52:00,Business,Rawalpindi,Unknown Location,15.6,,August,10-20 miles,Day Ride,Monday,False,0.78,32.19,9
 2016-08-15 15:20:00,2016-08-15 15:47:00,Business,Unknown Location,Unknown Location,14.1,,August,10-20 miles,Day Ride,Monday,True,0.45,50.43,15
 2016-08-15 16:52:00,2016-08-15 17:30:00,Business,Unknown Location,Unknown Location,15.7,,August,10-20 miles,Day Ride,Monday,True,0.63,40.11,16
 2016-08-15 19:08:00,2016-08-15 20:30:00,Business,Unknown Location,Unknown Location,25.9,Temporary Site,August,20-30 miles,Night Ride,Monday,True,1.37,30.42,19
@@ -667,8 +667,8 @@ START_DATE,END_DATE,CATEGORY,START,STOP,MILES,PURPOSE,MONTH,MILES_BUCKET,DAY_NIG
 2016-08-16 15:13:00,2016-08-16 15:36:00,Business,Unknown Location,Unknown Location,16.2,,August,10-20 miles,Day Ride,Tuesday,True,0.38,68.61,15
 2016-08-17 10:17:00,2016-08-17 10:41:00,Business,Unknown Location,Unknown Location,2.6,,August,0-10 miles,Day Ride,Wednesday,True,0.4,10.46,10
 2016-08-17 10:57:00,2016-08-17 11:20:00,Business,Unknown Location,Unknown Location,12.1,,August,10-20 miles,Day Ride,Wednesday,True,0.38,51.24,10
-2016-08-17 14:45:00,2016-08-17 14:50:00,Business,Unknown Location,R?walpindi,1.4,,August,0-10 miles,Day Ride,Wednesday,False,0.08,28.16,14
-2016-08-17 15:32:00,2016-08-17 15:47:00,Business,R?walpindi,Islamabad,6.4,,August,0-10 miles,Day Ride,Wednesday,False,0.25,41.2,15
+2016-08-17 14:45:00,2016-08-17 14:50:00,Business,Unknown Location,Rawalpindi,1.4,,August,0-10 miles,Day Ride,Wednesday,False,0.08,28.16,14
+2016-08-17 15:32:00,2016-08-17 15:47:00,Business,Rawalpindi,Islamabad,6.4,,August,0-10 miles,Day Ride,Wednesday,False,0.25,41.2,15
 2016-08-17 16:29:00,2016-08-17 16:50:00,Business,Islamabad,Unknown Location,7.3,,August,0-10 miles,Day Ride,Wednesday,False,0.35,33.57,16
 2016-08-17 16:54:00,2016-08-17 17:00:00,Business,Unknown Location,Unknown Location,5.3,,August,0-10 miles,Day Ride,Wednesday,True,0.1,85.3,16
 2016-08-17 17:05:00,2016-08-17 17:34:00,Business,Unknown Location,Unknown Location,5.5,,August,0-10 miles,Day Ride,Wednesday,True,0.48,18.44,17
@@ -676,8 +676,8 @@ START_DATE,END_DATE,CATEGORY,START,STOP,MILES,PURPOSE,MONTH,MILES_BUCKET,DAY_NIG
 2016-08-18 18:40:00,2016-08-18 19:07:00,Business,Unknown Location,Unknown Location,7.6,Temporary Site,August,0-10 miles,Night Ride,Thursday,True,0.45,27.18,18
 2016-08-19 08:24:00,2016-08-19 08:45:00,Business,Unknown Location,Noorpur Shahan,7.6,,August,0-10 miles,Day Ride,Friday,False,0.35,34.95,8
 2016-08-19 08:54:00,2016-08-19 09:07:00,Business,Noorpur Shahan,Islamabad,3.3,,August,0-10 miles,Day Ride,Friday,False,0.22,24.14,8
-2016-08-19 09:27:00,2016-08-19 09:47:00,Business,Islamabad,R?walpindi,6.5,,August,0-10 miles,Day Ride,Friday,False,0.33,31.7,9
-2016-08-19 10:57:00,2016-08-19 11:06:00,Business,R?walpindi,Unknown Location,2.0,,August,0-10 miles,Day Ride,Friday,False,0.15,21.46,10
+2016-08-19 09:27:00,2016-08-19 09:47:00,Business,Islamabad,Rawalpindi,6.5,,August,0-10 miles,Day Ride,Friday,False,0.33,31.7,9
+2016-08-19 10:57:00,2016-08-19 11:06:00,Business,Rawalpindi,Unknown Location,2.0,,August,0-10 miles,Day Ride,Friday,False,0.15,21.46,10
 2016-08-19 12:07:00,2016-08-19 12:24:00,Business,Unknown Location,Islamabad,5.7,,August,0-10 miles,Day Ride,Friday,False,0.28,32.76,12
 2016-08-19 15:51:00,2016-08-19 16:06:00,Business,Islamabad,Islamabad,3.2,,August,0-10 miles,Day Ride,Friday,True,0.25,20.6,15
 2016-08-19 17:12:00,2016-08-19 17:52:00,Business,Islamabad,Unknown Location,12.5,,August,10-20 miles,Day Ride,Friday,False,0.67,30.02,17
@@ -693,9 +693,9 @@ START_DATE,END_DATE,CATEGORY,START,STOP,MILES,PURPOSE,MONTH,MILES_BUCKET,DAY_NIG
 2016-08-22 14:07:00,2016-08-22 14:31:00,Business,Islamabad,Unknown Location,10.9,,August,10-20 miles,Day Ride,Monday,False,0.4,43.85,14
 2016-08-22 15:14:00,2016-08-22 15:49:00,Business,Unknown Location,Unknown Location,19.0,,August,10-20 miles,Day Ride,Monday,True,0.58,52.72,15
 2016-08-22 15:59:00,2016-08-22 17:16:00,Business,Unknown Location,Unknown Location,19.0,,August,10-20 miles,Day Ride,Monday,True,1.28,23.89,15
-2016-08-22 19:58:00,2016-08-22 20:50:00,Business,Unknown Location,R?walpindi,7.9,,August,0-10 miles,Night Ride,Monday,False,0.87,14.61,19
-2016-08-22 20:53:00,2016-08-22 21:31:00,Business,R?walpindi,R?walpindi,4.1,,August,0-10 miles,Night Ride,Monday,True,0.63,10.47,20
-2016-08-22 22:31:00,2016-08-22 23:00:00,Business,R?walpindi,Unknown Location,18.7,,August,10-20 miles,Night Ride,Monday,False,0.48,62.7,22
+2016-08-22 19:58:00,2016-08-22 20:50:00,Business,Unknown Location,Rawalpindi,7.9,,August,0-10 miles,Night Ride,Monday,False,0.87,14.61,19
+2016-08-22 20:53:00,2016-08-22 21:31:00,Business,Rawalpindi,Rawalpindi,4.1,,August,0-10 miles,Night Ride,Monday,True,0.63,10.47,20
+2016-08-22 22:31:00,2016-08-22 23:00:00,Business,Rawalpindi,Unknown Location,18.7,,August,10-20 miles,Night Ride,Monday,False,0.48,62.7,22
 2016-08-23 08:10:00,2016-08-23 08:25:00,Business,Unknown Location,Noorpur Shahan,8.7,,August,0-10 miles,Day Ride,Tuesday,False,0.25,56.01,8
 2016-08-23 09:35:00,2016-08-23 10:09:00,Business,Noorpur Shahan,Unknown Location,7.5,,August,0-10 miles,Day Ride,Tuesday,False,0.57,21.18,9
 2016-08-23 12:59:00,2016-08-23 13:15:00,Business,Unknown Location,Noorpur Shahan,7.7,,August,0-10 miles,Day Ride,Tuesday,False,0.27,45.9,12
@@ -748,7 +748,7 @@ START_DATE,END_DATE,CATEGORY,START,STOP,MILES,PURPOSE,MONTH,MILES_BUCKET,DAY_NIG
 2016-09-01 18:49:00,2016-09-01 19:08:00,Business,Unknown Location,Unknown Location,2.2,,September,0-10 miles,Night Ride,Thursday,True,0.32,11.06,18
 2016-09-02 11:37:00,2016-09-02 12:24:00,Business,Unknown Location,Islamabad,9.2,,September,0-10 miles,Day Ride,Friday,False,0.78,18.98,11
 2016-09-02 18:56:00,2016-09-02 19:37:00,Business,Unknown Location,Unknown Location,12.9,,September,10-20 miles,Night Ride,Friday,True,0.68,30.53,18
-2016-09-05 10:25:00,2016-09-05 10:44:00,Business,Unknown Location,R?walpindi,17.2,,September,10-20 miles,Day Ride,Monday,False,0.32,86.5,10
+2016-09-05 10:25:00,2016-09-05 10:44:00,Business,Unknown Location,Rawalpindi,17.2,,September,10-20 miles,Day Ride,Monday,False,0.32,86.5,10
 2016-09-10 10:28:00,2016-09-10 10:45:00,Business,Unknown Location,Unknown Location,2.8,,September,0-10 miles,Day Ride,Saturday,True,0.28,16.09,10
 2016-09-11 09:51:00,2016-09-11 09:55:00,Business,Unknown Location,Unknown Location,8.6,,September,0-10 miles,Day Ride,Sunday,True,0.07,197.72,9
 2016-09-11 21:40:00,2016-09-11 21:42:00,Business,Unknown Location,Unknown Location,9.8,,September,0-10 miles,Night Ride,Sunday,True,0.03,525.72,21
@@ -759,13 +759,13 @@ START_DATE,END_DATE,CATEGORY,START,STOP,MILES,PURPOSE,MONTH,MILES_BUCKET,DAY_NIG
 2016-09-14 11:55:00,2016-09-14 11:59:00,Business,Unknown Location,Unknown Location,0.7,,September,0-10 miles,Day Ride,Wednesday,True,0.07,16.09,11
 2016-09-15 20:33:00,2016-09-15 20:38:00,Business,Unknown Location,Unknown Location,0.9,,September,0-10 miles,Night Ride,Thursday,True,0.08,18.11,20
 2016-09-18 18:07:00,2016-09-18 18:11:00,Business,Unknown Location,Unknown Location,9.4,,September,0-10 miles,Night Ride,Sunday,True,0.07,216.11,18
-2016-09-19 06:18:00,2016-09-19 06:49:00,Business,R?walpindi,Unknown Location,18.2,,September,10-20 miles,Day Ride,Monday,False,0.52,56.33,6
+2016-09-19 06:18:00,2016-09-19 06:49:00,Business,Rawalpindi,Unknown Location,18.2,,September,10-20 miles,Day Ride,Monday,False,0.52,56.33,6
 2016-09-19 14:40:00,2016-09-19 14:56:00,Business,Unknown Location,Islamabad,10.5,,September,10-20 miles,Day Ride,Monday,False,0.27,62.59,14
 2016-09-19 16:23:00,2016-09-19 16:31:00,Business,Islamabad,Unknown Location,5.7,,September,0-10 miles,Day Ride,Monday,False,0.13,70.56,16
 2016-09-19 17:36:00,2016-09-19 18:20:00,Business,Unknown Location,Unknown Location,18.0,,September,10-20 miles,Day Ride,Monday,True,0.73,39.68,17
 2016-09-19 19:10:00,2016-09-19 19:49:00,Business,Unknown Location,Islamabad,18.3,,September,10-20 miles,Night Ride,Monday,False,0.65,45.31,19
 2016-09-20 11:29:00,2016-09-20 11:48:00,Business,Islamabad,Unknown Location,16.5,,September,10-20 miles,Day Ride,Tuesday,False,0.32,82.98,11
-2016-09-20 20:47:00,2016-09-20 22:47:00,Business,Unknown Location,R?walpindi,9.6,,September,0-10 miles,Night Ride,Tuesday,False,2.0,7.72,20
+2016-09-20 20:47:00,2016-09-20 22:47:00,Business,Unknown Location,Rawalpindi,9.6,,September,0-10 miles,Night Ride,Tuesday,False,2.0,7.72,20
 2016-09-23 13:15:00,2016-09-23 13:40:00,Business,Karachi,Karachi,2.9,,September,0-10 miles,Day Ride,Friday,True,0.42,11.11,13
 2016-09-24 14:34:00,2016-09-24 15:15:00,Business,Karachi,Unknown Location,8.2,,September,0-10 miles,Day Ride,Saturday,False,0.68,19.41,14
 2016-09-24 20:29:00,2016-09-24 20:33:00,Business,Unknown Location,Unknown Location,2.4,,September,0-10 miles,Night Ride,Saturday,True,0.07,55.18,20
@@ -783,8 +783,8 @@ START_DATE,END_DATE,CATEGORY,START,STOP,MILES,PURPOSE,MONTH,MILES_BUCKET,DAY_NIG
 2016-10-03 22:04:00,2016-10-03 22:33:00,Business,Islamabad,Unknown Location,12.7,,October,10-20 miles,Night Ride,Monday,False,0.48,42.58,22
 2016-10-04 09:50:00,2016-10-04 10:52:00,Business,Unknown Location,Unknown Location,28.6,,October,20-30 miles,Day Ride,Tuesday,True,1.03,44.69,9
 2016-10-04 12:17:00,2016-10-04 12:18:00,Business,Unknown Location,Unknown Location,15.1,,October,10-20 miles,Day Ride,Tuesday,True,0.02,1215.05,12
-2016-10-06 08:49:00,2016-10-06 11:36:00,Business,Unknown Location,R?walpindi,17.9,,October,10-20 miles,Day Ride,Thursday,False,2.78,10.36,8
-2016-10-06 17:23:00,2016-10-06 17:40:00,Business,R?walpindi,Unknown Location,112.6,,October,Above 50 miles,Day Ride,Thursday,False,0.28,647.18,17
+2016-10-06 08:49:00,2016-10-06 11:36:00,Business,Unknown Location,Rawalpindi,17.9,,October,10-20 miles,Day Ride,Thursday,False,2.78,10.36,8
+2016-10-06 17:23:00,2016-10-06 17:40:00,Business,Rawalpindi,Unknown Location,112.6,,October,Above 50 miles,Day Ride,Thursday,False,0.28,647.18,17
 2016-10-06 18:37:00,2016-10-06 18:39:00,Business,Unknown Location,Unknown Location,18.4,,October,10-20 miles,Night Ride,Thursday,True,0.03,987.06,18
 2016-10-06 19:46:00,2016-10-06 20:26:00,Business,Unknown Location,Unknown Location,13.8,,October,10-20 miles,Night Ride,Thursday,True,0.67,33.15,19
 2016-10-07 10:56:00,2016-10-07 10:59:00,Business,Unknown Location,Lahore,33.2,,October,30-40 miles,Day Ride,Friday,False,0.05,1068.6,10
@@ -798,16 +798,16 @@ START_DATE,END_DATE,CATEGORY,START,STOP,MILES,PURPOSE,MONTH,MILES_BUCKET,DAY_NIG
 2016-10-09 14:04:00,2016-10-09 14:23:00,Business,Unknown Location,Unknown Location,7.7,Temporary Site,October,0-10 miles,Day Ride,Sunday,True,0.32,38.72,14
 2016-10-10 17:22:00,2016-10-10 17:28:00,Business,Islamabad,Islamabad,1.7,,October,0-10 miles,Day Ride,Monday,True,0.1,27.36,17
 2016-10-10 17:33:00,2016-10-10 18:13:00,Business,Islamabad,Unknown Location,9.5,,October,0-10 miles,Day Ride,Monday,False,0.67,22.82,17
-2016-10-11 01:27:00,2016-10-11 02:08:00,Business,Unknown Location,R?walpindi,17.1,Meeting,October,10-20 miles,Day Ride,Tuesday,False,0.68,40.47,1
-2016-10-12 19:18:00,2016-10-12 19:21:00,Business,R?walpindi,Unknown Location,18.4,,October,10-20 miles,Night Ride,Wednesday,False,0.05,592.24,19
+2016-10-11 01:27:00,2016-10-11 02:08:00,Business,Unknown Location,Rawalpindi,17.1,Meeting,October,10-20 miles,Day Ride,Tuesday,False,0.68,40.47,1
+2016-10-12 19:18:00,2016-10-12 19:21:00,Business,Rawalpindi,Unknown Location,18.4,,October,10-20 miles,Night Ride,Wednesday,False,0.05,592.24,19
 2016-10-13 11:20:00,2016-10-13 11:58:00,Business,Unknown Location,Islamabad,9.8,,October,0-10 miles,Day Ride,Thursday,False,0.63,25.03,11
 2016-10-13 12:08:00,2016-10-13 12:14:00,Business,Islamabad,Islamabad,1.0,,October,0-10 miles,Day Ride,Thursday,True,0.1,16.09,12
 2016-10-13 13:37:00,2016-10-13 13:46:00,Business,Islamabad,Islamabad,2.3,,October,0-10 miles,Day Ride,Thursday,True,0.15,24.68,13
 2016-10-13 16:08:00,2016-10-13 16:53:00,Business,Islamabad,Unknown Location,10.9,,October,10-20 miles,Day Ride,Thursday,False,0.75,23.39,16
-2016-10-14 08:50:00,2016-10-14 09:44:00,Business,Unknown Location,R?walpindi,12.7,,October,10-20 miles,Day Ride,Friday,False,0.9,22.71,8
-2016-10-14 10:16:00,2016-10-14 10:52:00,Business,R?walpindi,Unknown Location,12.4,,October,10-20 miles,Day Ride,Friday,False,0.6,33.26,10
+2016-10-14 08:50:00,2016-10-14 09:44:00,Business,Unknown Location,Rawalpindi,12.7,,October,10-20 miles,Day Ride,Friday,False,0.9,22.71,8
+2016-10-14 10:16:00,2016-10-14 10:52:00,Business,Rawalpindi,Unknown Location,12.4,,October,10-20 miles,Day Ride,Friday,False,0.6,33.26,10
 2016-10-14 15:56:00,2016-10-14 16:20:00,Business,Unknown Location,Unknown Location,3.8,,October,0-10 miles,Day Ride,Friday,True,0.4,15.29,15
-2016-10-14 23:54:00,2016-10-15 02:06:00,Business,Unknown Location,R?walpindi,17.0,Meeting,October,10-20 miles,Night Ride,Friday,False,2.2,12.44,23
+2016-10-14 23:54:00,2016-10-15 02:06:00,Business,Unknown Location,Rawalpindi,17.0,Meeting,October,10-20 miles,Night Ride,Friday,False,2.2,12.44,23
 2016-10-15 22:28:00,2016-10-15 22:48:00,Business,Morrisville,Morrisville,6.2,,October,0-10 miles,Night Ride,Saturday,True,0.33,30.24,22
 2016-10-16 00:01:00,2016-10-16 00:14:00,Business,Morrisville,Cary,3.1,,October,0-10 miles,Day Ride,Sunday,False,0.22,22.68,0
 2016-10-16 12:52:00,2016-10-16 13:11:00,Business,Cary,Durham,10.5,Meeting,October,10-20 miles,Day Ride,Sunday,False,0.32,52.81,12
@@ -1113,39 +1113,39 @@ START_DATE,END_DATE,CATEGORY,START,STOP,MILES,PURPOSE,MONTH,MILES_BUCKET,DAY_NIG
 2016-12-26 10:15:00,2016-12-26 10:36:00,Business,Lahore,Lahore,7.7,Customer Visit,December,0-10 miles,Day Ride,Monday,True,0.35,35.41,10
 2016-12-26 11:29:00,2016-12-26 11:42:00,Business,Lahore,Lahore,3.8,Customer Visit,December,0-10 miles,Day Ride,Monday,True,0.22,27.8,11
 2016-12-26 13:09:00,2016-12-26 13:43:00,Business,Lahore,Unknown Location,7.9,Meeting,December,0-10 miles,Day Ride,Monday,False,0.57,22.3,13
-2016-12-27 07:02:00,2016-12-27 07:14:00,Business,Kar?chi,Kar?chi,4.9,Temporary Site,December,0-10 miles,Day Ride,Tuesday,True,0.2,39.43,7
-2016-12-27 08:37:00,2016-12-27 08:59:00,Business,Kar?chi,Kar?chi,5.0,Meal/Entertain,December,0-10 miles,Day Ride,Tuesday,True,0.37,21.75,8
-2016-12-27 12:53:00,2016-12-27 12:57:00,Business,Kar?chi,Kar?chi,0.6,Meal/Entertain,December,0-10 miles,Day Ride,Tuesday,True,0.07,13.79,12
-2016-12-27 14:49:00,2016-12-27 15:03:00,Business,Kar?chi,Unknown Location,3.1,Customer Visit,December,0-10 miles,Day Ride,Tuesday,False,0.23,21.69,14
-2016-12-27 16:34:00,2016-12-27 16:58:00,Business,Unknown Location,Kar?chi,7.9,Meeting,December,0-10 miles,Day Ride,Tuesday,False,0.4,31.78,16
-2016-12-27 19:19:00,2016-12-27 19:50:00,Business,Kar?chi,Kar?chi,5.5,Customer Visit,December,0-10 miles,Night Ride,Tuesday,True,0.52,17.02,19
-2016-12-28 08:34:00,2016-12-28 09:06:00,Business,Kar?chi,Unknown Location,10.3,Meal/Entertain,December,10-20 miles,Day Ride,Wednesday,False,0.53,31.28,8
-2016-12-28 11:42:00,2016-12-28 12:12:00,Business,Unknown Location,Kar?chi,10.4,Errand/Supplies,December,10-20 miles,Day Ride,Wednesday,False,0.5,33.47,11
-2016-12-28 13:53:00,2016-12-28 14:01:00,Business,Kar?chi,Kar?chi,2.0,Errand/Supplies,December,0-10 miles,Day Ride,Wednesday,True,0.13,24.76,13
-2016-12-28 15:04:00,2016-12-28 15:39:00,Business,Kar?chi,Unknown Location,8.5,Meal/Entertain,December,0-10 miles,Day Ride,Wednesday,False,0.58,23.59,15
-2016-12-28 17:02:00,2016-12-28 17:16:00,Business,Unknown Location,Kar?chi,4.4,Errand/Supplies,December,0-10 miles,Day Ride,Wednesday,False,0.23,30.79,17
-2016-12-28 18:33:00,2016-12-28 18:56:00,Business,Kar?chi,Kar?chi,3.8,Errand/Supplies,December,0-10 miles,Night Ride,Wednesday,True,0.38,16.09,18
-2016-12-28 22:44:00,2016-12-28 23:18:00,Business,Kar?chi,Kar?chi,5.1,Errand/Supplies,December,0-10 miles,Night Ride,Wednesday,True,0.57,14.4,22
-2016-12-29 00:49:00,2016-12-29 01:06:00,Business,Kar?chi,Kar?chi,3.8,Errand/Supplies,December,0-10 miles,Day Ride,Thursday,True,0.28,21.84,0
-2016-12-29 09:44:00,2016-12-29 10:07:00,Business,Kar?chi,Unknown Location,11.6,Meal/Entertain,December,10-20 miles,Day Ride,Thursday,False,0.38,49.13,9
-2016-12-29 11:28:00,2016-12-29 12:00:00,Business,Unknown Location,Kar?chi,11.9,Meal/Entertain,December,10-20 miles,Day Ride,Thursday,False,0.53,36.13,11
-2016-12-29 12:25:00,2016-12-29 12:33:00,Business,Kar?chi,Kar?chi,1.4,Errand/Supplies,December,0-10 miles,Day Ride,Thursday,True,0.13,17.33,12
-2016-12-29 13:17:00,2016-12-29 13:24:00,Business,Kar?chi,Kar?chi,1.1,Errand/Supplies,December,0-10 miles,Day Ride,Thursday,True,0.12,14.75,13
-2016-12-29 13:56:00,2016-12-29 14:11:00,Business,Kar?chi,Kar?chi,4.1,Airport/Travel,December,0-10 miles,Day Ride,Thursday,True,0.25,26.39,13
-2016-12-29 14:42:00,2016-12-29 14:58:00,Business,Kar?chi,Kar?chi,6.1,Between Offices,December,0-10 miles,Day Ride,Thursday,True,0.27,36.36,14
-2016-12-29 15:05:00,2016-12-29 15:16:00,Business,Kar?chi,Kar?chi,1.3,Errand/Supplies,December,0-10 miles,Day Ride,Thursday,True,0.18,11.62,15
-2016-12-29 18:59:00,2016-12-29 19:14:00,Business,Kar?chi,Unknown Location,3.0,Meal/Entertain,December,0-10 miles,Night Ride,Thursday,False,0.25,19.31,18
-2016-12-29 19:50:00,2016-12-29 20:10:00,Business,Unknown Location,Kar?chi,4.1,Customer Visit,December,0-10 miles,Night Ride,Thursday,False,0.33,19.99,19
-2016-12-29 20:15:00,2016-12-29 20:45:00,Business,Kar?chi,Kar?chi,7.2,Meeting,December,0-10 miles,Night Ride,Thursday,True,0.5,23.17,20
-2016-12-29 20:53:00,2016-12-29 21:42:00,Business,Kar?chi,Unknown Location,6.4,,December,0-10 miles,Night Ride,Thursday,False,0.82,12.56,20
-2016-12-29 23:14:00,2016-12-29 23:47:00,Business,Unknown Location,Kar?chi,12.9,Meeting,December,10-20 miles,Night Ride,Thursday,False,0.55,37.75,23
-2016-12-30 10:15:00,2016-12-30 10:33:00,Business,Kar?chi,Kar?chi,2.8,Errand/Supplies,December,0-10 miles,Day Ride,Friday,True,0.3,15.02,10
-2016-12-30 11:31:00,2016-12-30 11:56:00,Business,Kar?chi,Kar?chi,2.9,Errand/Supplies,December,0-10 miles,Day Ride,Friday,True,0.42,11.11,11
-2016-12-30 15:41:00,2016-12-30 16:03:00,Business,Kar?chi,Kar?chi,4.6,Errand/Supplies,December,0-10 miles,Day Ride,Friday,True,0.37,20.01,15
-2016-12-30 16:45:00,2016-12-30 17:08:00,Business,Kar?chi,Kar?chi,4.6,Meeting,December,0-10 miles,Day Ride,Friday,True,0.38,19.48,16
-2016-12-30 23:06:00,2016-12-30 23:10:00,Business,Kar?chi,Kar?chi,0.8,Customer Visit,December,0-10 miles,Night Ride,Friday,True,0.07,18.39,23
-2016-12-31 01:07:00,2016-12-31 01:14:00,Business,Kar?chi,Kar?chi,0.7,Meeting,December,0-10 miles,Day Ride,Saturday,True,0.12,9.39,1
-2016-12-31 13:24:00,2016-12-31 13:42:00,Business,Kar?chi,Unknown Location,3.9,Temporary Site,December,0-10 miles,Day Ride,Saturday,False,0.3,20.92,13
+2016-12-27 07:02:00,2016-12-27 07:14:00,Business,Karachi,Karachi,4.9,Temporary Site,December,0-10 miles,Day Ride,Tuesday,True,0.2,39.43,7
+2016-12-27 08:37:00,2016-12-27 08:59:00,Business,Karachi,Karachi,5.0,Meal/Entertain,December,0-10 miles,Day Ride,Tuesday,True,0.37,21.75,8
+2016-12-27 12:53:00,2016-12-27 12:57:00,Business,Karachi,Karachi,0.6,Meal/Entertain,December,0-10 miles,Day Ride,Tuesday,True,0.07,13.79,12
+2016-12-27 14:49:00,2016-12-27 15:03:00,Business,Karachi,Unknown Location,3.1,Customer Visit,December,0-10 miles,Day Ride,Tuesday,False,0.23,21.69,14
+2016-12-27 16:34:00,2016-12-27 16:58:00,Business,Unknown Location,Karachi,7.9,Meeting,December,0-10 miles,Day Ride,Tuesday,False,0.4,31.78,16
+2016-12-27 19:19:00,2016-12-27 19:50:00,Business,Karachi,Karachi,5.5,Customer Visit,December,0-10 miles,Night Ride,Tuesday,True,0.52,17.02,19
+2016-12-28 08:34:00,2016-12-28 09:06:00,Business,Karachi,Unknown Location,10.3,Meal/Entertain,December,10-20 miles,Day Ride,Wednesday,False,0.53,31.28,8
+2016-12-28 11:42:00,2016-12-28 12:12:00,Business,Unknown Location,Karachi,10.4,Errand/Supplies,December,10-20 miles,Day Ride,Wednesday,False,0.5,33.47,11
+2016-12-28 13:53:00,2016-12-28 14:01:00,Business,Karachi,Karachi,2.0,Errand/Supplies,December,0-10 miles,Day Ride,Wednesday,True,0.13,24.76,13
+2016-12-28 15:04:00,2016-12-28 15:39:00,Business,Karachi,Unknown Location,8.5,Meal/Entertain,December,0-10 miles,Day Ride,Wednesday,False,0.58,23.59,15
+2016-12-28 17:02:00,2016-12-28 17:16:00,Business,Unknown Location,Karachi,4.4,Errand/Supplies,December,0-10 miles,Day Ride,Wednesday,False,0.23,30.79,17
+2016-12-28 18:33:00,2016-12-28 18:56:00,Business,Karachi,Karachi,3.8,Errand/Supplies,December,0-10 miles,Night Ride,Wednesday,True,0.38,16.09,18
+2016-12-28 22:44:00,2016-12-28 23:18:00,Business,Karachi,Karachi,5.1,Errand/Supplies,December,0-10 miles,Night Ride,Wednesday,True,0.57,14.4,22
+2016-12-29 00:49:00,2016-12-29 01:06:00,Business,Karachi,Karachi,3.8,Errand/Supplies,December,0-10 miles,Day Ride,Thursday,True,0.28,21.84,0
+2016-12-29 09:44:00,2016-12-29 10:07:00,Business,Karachi,Unknown Location,11.6,Meal/Entertain,December,10-20 miles,Day Ride,Thursday,False,0.38,49.13,9
+2016-12-29 11:28:00,2016-12-29 12:00:00,Business,Unknown Location,Karachi,11.9,Meal/Entertain,December,10-20 miles,Day Ride,Thursday,False,0.53,36.13,11
+2016-12-29 12:25:00,2016-12-29 12:33:00,Business,Karachi,Karachi,1.4,Errand/Supplies,December,0-10 miles,Day Ride,Thursday,True,0.13,17.33,12
+2016-12-29 13:17:00,2016-12-29 13:24:00,Business,Karachi,Karachi,1.1,Errand/Supplies,December,0-10 miles,Day Ride,Thursday,True,0.12,14.75,13
+2016-12-29 13:56:00,2016-12-29 14:11:00,Business,Karachi,Karachi,4.1,Airport/Travel,December,0-10 miles,Day Ride,Thursday,True,0.25,26.39,13
+2016-12-29 14:42:00,2016-12-29 14:58:00,Business,Karachi,Karachi,6.1,Between Offices,December,0-10 miles,Day Ride,Thursday,True,0.27,36.36,14
+2016-12-29 15:05:00,2016-12-29 15:16:00,Business,Karachi,Karachi,1.3,Errand/Supplies,December,0-10 miles,Day Ride,Thursday,True,0.18,11.62,15
+2016-12-29 18:59:00,2016-12-29 19:14:00,Business,Karachi,Unknown Location,3.0,Meal/Entertain,December,0-10 miles,Night Ride,Thursday,False,0.25,19.31,18
+2016-12-29 19:50:00,2016-12-29 20:10:00,Business,Unknown Location,Karachi,4.1,Customer Visit,December,0-10 miles,Night Ride,Thursday,False,0.33,19.99,19
+2016-12-29 20:15:00,2016-12-29 20:45:00,Business,Karachi,Karachi,7.2,Meeting,December,0-10 miles,Night Ride,Thursday,True,0.5,23.17,20
+2016-12-29 20:53:00,2016-12-29 21:42:00,Business,Karachi,Unknown Location,6.4,,December,0-10 miles,Night Ride,Thursday,False,0.82,12.56,20
+2016-12-29 23:14:00,2016-12-29 23:47:00,Business,Unknown Location,Karachi,12.9,Meeting,December,10-20 miles,Night Ride,Thursday,False,0.55,37.75,23
+2016-12-30 10:15:00,2016-12-30 10:33:00,Business,Karachi,Karachi,2.8,Errand/Supplies,December,0-10 miles,Day Ride,Friday,True,0.3,15.02,10
+2016-12-30 11:31:00,2016-12-30 11:56:00,Business,Karachi,Karachi,2.9,Errand/Supplies,December,0-10 miles,Day Ride,Friday,True,0.42,11.11,11
+2016-12-30 15:41:00,2016-12-30 16:03:00,Business,Karachi,Karachi,4.6,Errand/Supplies,December,0-10 miles,Day Ride,Friday,True,0.37,20.01,15
+2016-12-30 16:45:00,2016-12-30 17:08:00,Business,Karachi,Karachi,4.6,Meeting,December,0-10 miles,Day Ride,Friday,True,0.38,19.48,16
+2016-12-30 23:06:00,2016-12-30 23:10:00,Business,Karachi,Karachi,0.8,Customer Visit,December,0-10 miles,Night Ride,Friday,True,0.07,18.39,23
+2016-12-31 01:07:00,2016-12-31 01:14:00,Business,Karachi,Karachi,0.7,Meeting,December,0-10 miles,Day Ride,Saturday,True,0.12,9.39,1
+2016-12-31 13:24:00,2016-12-31 13:42:00,Business,Karachi,Unknown Location,3.9,Temporary Site,December,0-10 miles,Day Ride,Saturday,False,0.3,20.92,13
 2016-12-31 15:03:00,2016-12-31 15:38:00,Business,Unknown Location,Unknown Location,16.2,Meeting,December,10-20 miles,Day Ride,Saturday,True,0.58,44.95,15
 2016-12-31 21:32:00,2016-12-31 21:50:00,Business,Katunayake,Gampaha,6.4,Temporary Site,December,0-10 miles,Night Ride,Saturday,False,0.3,34.33,21
 2016-12-31 22:08:00,2016-12-31 23:51:00,Business,Gampaha,Ilukwatta,48.2,Temporary Site,December,40-50 miles,Night Ride,Saturday,False,1.72,45.1,22
